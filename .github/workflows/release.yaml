@@ -25,7 +25,7 @@ jobs:
     name: Build the .deb
     runs-on: ubuntu-latest
     container:
-      image: debian:trixie@sha256:3cda3ca472ce45507a5109c6a3907093e24d9ae67d55954c9a07a45665dafba2
+      image: docker.io/library/debian:trixie@sha256:3cda3ca472ce45507a5109c6a3907093e24d9ae67d55954c9a07a45665dafba2
     steps:
       - name: Install the packaging tools
         run: |
