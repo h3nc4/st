@@ -86,7 +86,7 @@ jobs:
     runs-on: ubuntu-latest
     needs: deb
     container:
-      image: docker.io/devuan/devuan:excalibur@sha256:b91d93f0d84a58a1a6f4dd13ba18c63190b52d31a909508e30758c1bf9e100e4
+      image: docker.io/devuan/devuan:excalibur@sha256:278683a8312d7c7d86b05c22f16e8aabbdfa04638010c99dd38f8b3f66337f0b
     steps:
       - name: Run actions/checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
