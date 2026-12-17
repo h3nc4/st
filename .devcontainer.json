@@ -1,6 +1,6 @@
 {
   "name": "st",
-  "image": "ghcr.io/h3nc4/x11-wayland-dev:18",
+  "image": "ghcr.io/h3nc4/x11-wayland-dev:19",
   "workspaceFolder": "/workspaces/st",
   "remoteUser": "dev",
   "postCreateCommand": "git config core.hooksPath scripts/hooks",
